@@ -118,9 +118,9 @@
     "dip.d2": "<span class=\"entry-label\">方法：</span>将零极点图渲染为 64×64 图像，并与 128 维频率响应向量配对，在 5 类滤波器分类上比较 PoleZeroCNN、FreqMLP 与后期融合的 FusionNet —— 在 750 个留出样本上达到 <span class=\"hl\">99.7–100% 准确率</span>，并附完整的 <strong>1,257 行 LaTeX 论文</strong>与 <strong>19 张自动生成图表</strong>。",
 
     /* ---- Projects ---- */
-    "proj.25cn.title": "<a href=\"https://25chinese.com\" target=\"_blank\" rel=\"noopener\">25Chinese — Windows 学中文学习软件（已上线产品）</a>",
-    "proj.25cn.meta": "桌面应用 · 已上线",
-    "proj.25cn.d": "一款已上线的 Windows 学中文软件：<strong>间隔重复闪卡</strong>、分步语法、<strong>AI 批改</strong>的每周与每日考试、全真读写模考、51 个真实场景对话并逐句纠错、错题本、学习记录，以及把中文 YouTube 视频变成跟读练习的<strong>智能视频</strong>。每日任务配合惩罚机制，连续天数才有约束力。Electron + React 客户端、Node/SQLite 接口，以及带配额池的 AI 路由。官网 <a href=\"https://25chinese.com\" target=\"_blank\" rel=\"noopener\">25chinese.com</a>，安装包见 <a href=\"https://github.com/j1s4nn/25chinese\" target=\"_blank\" rel=\"noopener\">GitHub</a> 与 <a href=\"https://huggingface.co/datasets/j1s4nn/25chinese-windows\" target=\"_blank\" rel=\"noopener\">Hugging Face</a>。",
+    "proj.25cn.title": "<a href=\"https://25chinese.com\" target=\"_blank\" rel=\"noopener\">25Chinese — Windows 学中文学习软件</a>",
+    "proj.25cn.meta": "高级产品 · 已上线",
+    "proj.25cn.d": "一款已上线的 Windows 学中文软件：<strong>间隔重复闪卡</strong>、分步语法、<strong>AI 批改</strong>的每周与每日考试、全真读写模考、51 个真实场景对话并逐句纠错、错题本、学习记录，以及把中文 YouTube 视频变成跟读练习的<strong>智能视频</strong>。每日任务配合惩罚机制，连续天数才有约束力。Electron + React 客户端、Node/SQLite 接口，以及带配额池的 AI 路由。官网 <a href=\"https://25chinese.com\" target=\"_blank\" rel=\"noopener\">25chinese.com</a>，安装包同步在 <a href=\"https://huggingface.co/datasets/j1s4nn/25chinese-windows\" target=\"_blank\" rel=\"noopener\">Hugging Face</a>。",
     "proj.duomind.title": "<a href=\"https://github.com/j1s4nn/duomind\" target=\"_blank\" rel=\"noopener\">duomind — Jev + 小型本地 LLM（系统 1 / 系统 2）</a>",
     "proj.duomind.meta": "LLM 系统",
     "proj.duomind.d": "将小型本地 LLM（系统 2）与 <strong>Jev</strong> 模型（系统 1）配对，使小模型<strong>更快、更准确</strong> —— 兼容 OpenAI、私有，并可在 Kilo Code 与 Cline 内低成本本地运行。项目页面位于 <a href=\"https://j1s4nn.github.io/duomind\" target=\"_blank\" rel=\"noopener\">j1s4nn.github.io/duomind</a>。",

@@ -35,6 +35,12 @@ Live at: https://j1s4nn.github.io
   Code and replication artifact: [jev-adaptive-granularity-WM](https://github.com/j1s4nn/jev-adaptive-granularity-WM).
   Project page: <https://j1s4nn.github.io/jev-adaptive-granularity-WM/>.
 
+## Product
+
+- **25Chinese** - Windows app for learning Mandarin: spaced-repetition flashcards, step-by-step grammar,
+  AI-graded weekly and daily exams, full reading/writing mock tests, 51 roleplay scenarios, corrections
+  notebook and smart-video shadowing. Live: <https://25chinese.com>
+
 ## Sections
 
 About · Stats · Highlights · Research Interests · Publications & Research Projects · Projects ·

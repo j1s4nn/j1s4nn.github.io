@@ -27,19 +27,16 @@ Live at: https://j1s4nn.github.io
   [10.5281/zenodo.23693517](https://doi.org/10.5281/zenodo.23693517).
   Code and artifacts: [JevGAG](https://github.com/j1s4nn/JevGAG).
   Project page: <https://j1s4nn.github.io/JevGAG/>.
-- **Under submission (2026) · Multimedia Tools and Applications (MTA):**
-  *Jev-Routed Temporal Granularity with Recovery and Hysteresis for Causal Video Generation*.
-  Open preprint — v2 DOI
+- **Open preprint (2026) · Zenodo:** *Jev-Routed Temporal Granularity with Recovery and Hysteresis for
+  Causal Video Generation*. Open preprint — v2 DOI
   [10.5281/zenodo.23984346](https://doi.org/10.5281/zenodo.23984346) (v1:
   [10.5281/zenodo.23395414](https://doi.org/10.5281/zenodo.23395414)).
   Code and replication artifact: [jev-adaptive-granularity-WM](https://github.com/j1s4nn/jev-adaptive-granularity-WM).
   Project page: <https://j1s4nn.github.io/jev-adaptive-granularity-WM/>.
-
-## Product
-
-- **25Chinese** - Windows app for learning Mandarin: spaced-repetition flashcards, step-by-step grammar,
-  AI-graded weekly and daily exams, full reading/writing mock tests, 51 roleplay scenarios, corrections
-  notebook and smart-video shadowing. Live: <https://25chinese.com>
+- **Premium engineering demo (2026) · 25Chinese:** full-stack Windows desktop + Node 22 API + SQLite
+  learning platform, built and deployed on an Alibaba Cloud ECS instance in Hong Kong (Ubuntu 24.04,
+  Caddy, systemd, signed updates, backups and restore drills). Public release notes:
+  <https://github.com/j1s4nn/25chinese>.
 
 ## Sections
 

@@ -36,18 +36,12 @@
     "hero.focus1": "人工智能与模式识别",
     "hero.focus2": "面向具身智能的机器视觉",
     "hero.btnEmail": "✉ 邮箱",
-    "hero.portalLearnKicker": "能力地图",
-    "hero.portalLearnTitle": "我从这些项目中学到了什么",
-    "hero.portalLearnDesc": "跨全部项目的语言、系统与研究主题",
-    "hero.portalFutureKicker": "研究议程",
-    "hero.portalFutureTitle": "未来研究",
-    "hero.portalFutureDesc": "AI 视觉、多模态 LLM 与世界模型",
 
     /* ---- Section titles ---- */
     "sec.about": "关于",
     "sec.highlights": "亮点",
     "sec.interests": "研究方向",
-    "sec.research": "论文与研究项目",
+    "sec.research": "研究项目",
     "sec.flagship": "旗舰工程项目",
     "sec.projects": "项目",
     "sec.learning": "我从这些项目中学到了什么",
@@ -60,7 +54,7 @@
     /* ---- About ---- */
     "about.p1": "我是中国<strong>南京信息工程大学（NUIST）</strong>的<strong>人工智能本科生</strong>，在这里设计、训练并严格评估深度学习系统。我的研究兴趣涵盖<strong>多模态 AI</strong>、<strong>生成式世界模型</strong>、大语言模型、计算机视觉以及可复现的机器学习研究。",
     "about.p2": "我的工作处于<strong>研究工程</strong>与<strong>应用 AI</strong> 的交叉点：我构建可复现的实验、公平的评估协议与定量分析，并把成果交付为他人真正可运行的工具。我的日常工作基于 PyTorch —— 设计并微调架构（CNN、Transformer、LSTM），使用 LangChain 与 FAISS 搭建检索增强生成（RAG）与智能体流水线，并编写决定模型是否真正有效的评估代码。",
-    "about.p3": "我的研究聚焦于因果视频生成中自适应时间粒度的<strong>两项第一作者研究</strong>。两项工作均已作为开放预印本发布于 <strong>Zenodo</strong>（Jev-Routed v2 <a href=\"https://doi.org/10.5281/zenodo.23984346\" target=\"_blank\" rel=\"noopener\">DOI 10.5281/zenodo.23984346</a>、v1 <a href=\"https://doi.org/10.5281/zenodo.23395414\" target=\"_blank\" rel=\"noopener\">DOI 10.5281/zenodo.23395414</a>；JevGAG <a href=\"https://doi.org/10.5281/zenodo.23693517\" target=\"_blank\" rel=\"noopener\">DOI 10.5281/zenodo.23693517</a>），其中一篇手稿目前正向 <strong>Computer Vision and Image Understanding（CVIU）</strong><span class=\"hl\">投稿</span>，每次发布均附带<strong>完整的复现工件</strong>。该研究审计了自适应时间粒度对因果视频生成器<em>何时</em>才真正有价值，并在两款计算特性不同的 GPU 上进行了评估。",
+    "about.p3": "我的研究聚焦于因果视频生成中自适应时间粒度的<strong>两项第一作者研究</strong>。两项工作均已作为开放预印本发布于 <strong>Zenodo</strong>（Jev-Routed v2 <a href=\"https://doi.org/10.5281/zenodo.23984346\" target=\"_blank\" rel=\"noopener\">DOI 10.5281/zenodo.23984346</a>、v1 <a href=\"https://doi.org/10.5281/zenodo.23395414\" target=\"_blank\" rel=\"noopener\">DOI 10.5281/zenodo.23395414</a>；JevGAG <a href=\"https://doi.org/10.5281/zenodo.23693517\" target=\"_blank\" rel=\"noopener\">DOI 10.5281/zenodo.23693517</a>），每次发布均附带<strong>完整的复现工件</strong>。该研究审计了自适应时间粒度对因果视频生成器<em>何时</em>才真正有价值，并在两款计算特性不同的 GPU 上进行了评估。",
     "about.p4": "我正在积极寻找<strong>AI/ML 研究实习</strong>机会，以及多模态 AI、世界模型、计算机视觉与人工智能及模式识别方向<strong>研究生（硕士）</strong>深造的机会。",
 
     /* ---- Stats ---- */
@@ -71,7 +65,7 @@
 
     /* ---- Highlights ---- */
     "hl1.title": "两项第一作者研究 · 开放预印本（Zenodo）",
-    "hl1.p": "撰写了关于因果视频世界模型自适应时间粒度的 <em>Jev-Routed</em> 与 <em>JevGAG + DDAG</em> 研究。两项工作均已作为 <strong>Zenodo 预印本</strong>开放获取，并附带完整、可复现的复现工件；其中一篇手稿正向 <strong>Computer Vision and Image Understanding（CVIU）</strong><span class=\"hl\">投稿</span>。",
+    "hl1.p": "撰写了关于因果视频世界模型自适应时间粒度的 <em>Jev-Routed</em> 与 <em>JevGAG + DDAG</em> 研究。两项工作均已作为 <strong>Zenodo 预印本</strong>开放获取，并附带完整、可复现的复现工件。",
     "hl2.title": "双 GPU、证据优先的审计",
     "hl2.p": "在 <strong>Tesla T4</strong> 与 <strong>A100-SXM4-80GB</strong> 上测量自适应时间粒度；当手工设计的基线失效（0.491）时，内在预填充探针达到 <span class=\"hl\">AUROC 0.798</span>。",
     "hl3.title": "完整交付的研究包",
@@ -94,10 +88,10 @@
     "int.dl.p": "模型设计、受控的架构对比与可复现评估。",
 
     /* ---- Publications ---- */
-    "res.note": "<span class=\"badge-zenodo\">Zenodo</span> <strong>两项第一作者研究</strong>已作为开放预印本公开，并附带完整复现工件；其中一篇手稿正向 <strong>Computer Vision and Image Understanding（CVIU）</strong><span class=\"hl\">投稿</span>。以下研究级项目均为自主研究。",
+    "res.note": "<span class=\"badge-zenodo\">Zenodo</span> <strong>两项第一作者研究</strong>已作为开放预印本公开，并附带完整复现工件。以下研究级项目均为自主研究。",
 
-    "pub.jevgag.meta": "<span class=\"badge-review\">投稿</span><span class=\"badge-zenodo\">Zenodo</span> 2026 · Computer Vision and Image Understanding（CVIU）",
-    "pub.jevgag.d1": "<span class=\"entry-label\">投稿 — Computer Vision and Image Understanding（CVIU），稿件编号 CVIU-26-3570。开放预印本 — DOI 10.5281/zenodo.23693517。</span>一项关于因果视频生成与交互式视频世界模型中<strong>自适应时间粒度</strong>的两部分研究计划：<em>第 1 部分 — JevGAG</em>（报告）审计生成器何时应投入精细的逐帧计算、何时使用更廉价的分块模式即可；<em>第 2 部分 — DDAG</em>（方法）将这些发现转化为可部署的、感知工作区（regime-aware）的规则。",
+    "pub.jevgag.meta": "<span class=\"badge-zenodo\">Zenodo</span> 2026 · 开放预印本 · DOI 10.5281/zenodo.23693517",
+    "pub.jevgag.d1": "<span class=\"entry-label\">开放预印本 — Zenodo DOI 10.5281/zenodo.23693517。</span>一项关于因果视频生成与交互式视频世界模型中<strong>自适应时间粒度</strong>的两部分研究计划：<em>第 1 部分 — JevGAG</em>（报告）审计生成器何时应投入精细的逐帧计算、何时使用更廉价的分块模式即可；<em>第 2 部分 — DDAG</em>（方法）将这些发现转化为可部署的、感知工作区（regime-aware）的规则。",
     "pub.jevgag.d2": "<span class=\"entry-label\">发现：</span>在一项针对因果扩散骨干网络、在匹配的 <strong>Tesla T4</strong> 与 <strong>A100-80GB</strong> 上的研究中，同一模式对位于成本盈亏平衡的<span class=\"hl\">两侧</span>；手工设计的上下文统计无法预测“粗粒度不安全”的片段（AUROC <span class=\"hl\">0.491</span>），而生成器自身预填充激活上的<span class=\"hl\">内在探针</span>达到 <span class=\"hl\">AUROC 0.798</span> —— 但在另一块 GPU 上却<em>反转</em>为 <span class=\"hl\">0.143</span>；只有对探针与采样器收敛残差使用<span class=\"hl\">多特征</span>模型才能在两者间迁移（<span class=\"hl\">0.842</span> / <span class=\"hl\">0.833</span>）。一种<span class=\"hl\">免训练的 25% 潜空间混合</span>将切换边界接缝削减 <span class=\"hl\">25%</span> 并提升保真度；<span class=\"hl\">工作区图</span>表明只有当廉价模式<em>更便宜且更差</em>时自适应才划算 —— 该计划诚实的结论是廉价模式<span class=\"hl\">从不更差</span>，因此最优策略是<em>固定</em>模式，只有在精确界定的区域内才值得部署路由器。",
 
     "pub.jevrouted.meta": "<span class=\"badge-zenodo\">Zenodo</span> 2026 · 开放预印本 · DOI 10.5281/zenodo.23984346",
@@ -228,7 +222,7 @@
     "edu.degree": "人工智能专业 理学学士",
     "edu.school": "南京信息工程大学（NUIST）— 中国 南京",
     "edu.date": "预计 2027 年 7 月",
-    "edu.li1": "关于因果视频生成中自适应时间粒度的<strong>两项第一作者研究</strong>，均已作为 <strong>Zenodo 预印本</strong>开放获取并附带完整复现工件（Jev-Routed v2 <a href=\"https://doi.org/10.5281/zenodo.23984346\" target=\"_blank\" rel=\"noopener\">DOI 10.5281/zenodo.23984346</a>、v1 <a href=\"https://doi.org/10.5281/zenodo.23395414\" target=\"_blank\" rel=\"noopener\">DOI 10.5281/zenodo.23395414</a>；<a href=\"https://doi.org/10.5281/zenodo.23693517\" target=\"_blank\" rel=\"noopener\">DOI 10.5281/zenodo.23693517</a>）；其中一篇手稿正向 <strong>Computer Vision and Image Understanding（CVIU）</strong><span class=\"hl\">投稿</span>。",
+    "edu.li1": "关于因果视频生成中自适应时间粒度的<strong>两项第一作者研究</strong>，均已作为 <strong>Zenodo 预印本</strong>开放获取并附带完整复现工件（Jev-Routed v2 <a href=\"https://doi.org/10.5281/zenodo.23984346\" target=\"_blank\" rel=\"noopener\">DOI 10.5281/zenodo.23984346</a>、v1 <a href=\"https://doi.org/10.5281/zenodo.23395414\" target=\"_blank\" rel=\"noopener\">DOI 10.5281/zenodo.23395414</a>；<a href=\"https://doi.org/10.5281/zenodo.23693517\" target=\"_blank\" rel=\"noopener\">DOI 10.5281/zenodo.23693517</a>）。",
     "edu.li2": "课程作业以<strong>完整研究包</strong>形式交付 —— 例如深度学习系统辨识（数字图像处理），包含完整 LaTeX 论文、可复现流水线与 19 张自动生成图表。",
     "edu.li3": "独立研究工程涵盖<strong>视频世界模型诊断</strong>（wmdrift）、<strong>多智能体自主性</strong>（ARIA）与<strong>受控视觉研究</strong>（FER_2026）。",
 
@@ -265,7 +259,6 @@
 
     /* ---- Tags (conceptual only; tech names kept in English) ---- */
     "tag.preprint": "预印本",
-    "tag.underreview": "投稿",
     "tag.causal": "因果视频生成",
     "tag.vwm": "视频世界模型",
     "tag.adaptive": "自适应计算",
@@ -281,7 +274,7 @@
   };
 
   var TITLE_ZH = "Md Jisan Hossen — AI 研究员 · 多模态 AI、世界模型与模式识别";
-  var DESC_ZH = "Md Jisan Hossen —— 中国 NUIST 的人工智能本科生研究员。研究多模态 AI、生成式视频世界模型、LLM/NLP、计算机视觉以及人工智能与模式识别。关于因果视频生成中自适应时间粒度的两项第一作者研究已在 Zenodo 开放获取（DOI 10.5281/zenodo.23984346（v2）、10.5281/zenodo.23395414（v1）与 10.5281/zenodo.23693517），其中一篇手稿正向 Computer Vision and Image Understanding（CVIU）投稿。预计 2027 年 7 月毕业。";
+  var DESC_ZH = "Md Jisan Hossen —— 中国 NUIST 的人工智能本科生研究员。研究多模态 AI、生成式视频世界模型、LLM/NLP、计算机视觉以及人工智能与模式识别。关于因果视频生成中自适应时间粒度的两项第一作者研究已在 Zenodo 开放获取（DOI 10.5281/zenodo.23984346（v2）、10.5281/zenodo.23395414（v1）与 10.5281/zenodo.23693517）。预计 2027 年 7 月毕业。";
 
   function safeGet(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
   function safeSet(k, v) { try { window.localStorage.setItem(k, v); } catch (e) { /* ignore */ } }

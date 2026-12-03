@@ -21,9 +21,9 @@ Live at: https://j1s4nn.github.io
 
 ## Featured
 
-- **Under submission (2026) · Computer Vision and Image Understanding (CVIU):** *JevGAG + DDAG —
+- **Open preprint (2026) · Zenodo:** *JevGAG + DDAG —
   Regime-Aware Adaptive Temporal Granularity for Causal Video World Models: When Does Adaptivity
-  Pay?* (manuscript CVIU-26-3570). Open preprint — DOI
+  Pay?* Open preprint — DOI
   [10.5281/zenodo.23693517](https://doi.org/10.5281/zenodo.23693517).
   Code and artifacts: [JevGAG](https://github.com/j1s4nn/JevGAG).
   Project page: <https://j1s4nn.github.io/JevGAG/>.
@@ -40,7 +40,7 @@ Live at: https://j1s4nn.github.io
 
 ## Sections
 
-About · Stats · Highlights · Research Interests · Publications & Research Projects · Projects ·
+About · Stats · Highlights · Research Interests · Research Projects · Projects ·
 Education · Skills · Contact
 
 ## Bilingual (EN / 中文)
